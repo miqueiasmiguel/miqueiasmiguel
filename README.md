@@ -15,9 +15,6 @@ OpenTelemetry and Angular, and I write down the reasoning as ADRs before the cod
 - **[honorare](https://github.com/miqueiasmiguel/honorare)** — medical billing reconciliation:
   predicts what each procedure should pay, reconciles it against what was paid and generates the
   appeal document. .NET, DDD, CQRS, OpenTelemetry, Angular.
-- **[vehicle-cdc-projection](https://github.com/miqueiasmiguel/vehicle-cdc-projection)** — a .NET 10
-  worker projecting PostgreSQL CDC (Debezium → Kafka) into a Valkey read model, with
-  last-write-wins by business timestamp and rebuild by replay. Runs on k3d with one command.
 - **[CathedrAll](https://github.com/IBS-Tec/cathedrall)** — church management system for my
   church, built with a volunteer team: .NET modular monolith, React admin, Astro site.
 
